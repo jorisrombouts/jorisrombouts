@@ -8,9 +8,9 @@ No black boxes, no over-engineering. Simple systems I understand, can measure, a
 
 <!-- live:start -->
 
-#### 🌤️ Stockholm — -1.2 °C, overcast
+#### 🌤️ Stockholm — 1.2 °C, heavy drizzle
 
-`██▇▆▅▄▃▂▂▁▁`  6h 17m of daylight, −2.7 min/day
+`██▇▆▅▄▃▂▂▁▁`  6h 15m of daylight, −2.6 min/day
 
 #### ⚽ NAC Breda — 2nd in the Eerste Divisie
 
