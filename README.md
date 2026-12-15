@@ -8,9 +8,9 @@ No black boxes, no over-engineering. Simple systems I understand, can measure, a
 
 <!-- live:start -->
 
-#### 🌤️ Stockholm — -1.0 °C, overcast
+#### 🌤️ Stockholm — -1.2 °C, overcast
 
-`█▇▆▅▅▄▃▂▂▁▁`  6h 09m of daylight, −2.0 min/day
+`█▇▆▅▅▄▃▂▂▁▁`  6h 08m of daylight, −1.9 min/day
 
 #### ⚽ NAC Breda — 2nd in the Eerste Divisie
 
