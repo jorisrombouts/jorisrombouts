@@ -8,16 +8,16 @@ No black boxes, no over-engineering. Simple systems I understand, can measure, a
 
 <!-- live:start -->
 
-#### 🌤️ Stockholm — 4.6 °C, overcast
+#### 🌤️ Stockholm — 5.5 °C, overcast
 
-`█▇▆▅▄▃▃▂▁▁▁`  6h 05m of daylight, −1.4 min/day
+`█▇▆▅▄▃▂▂▁▁▁`  6h 05m of daylight, −1.2 min/day
 
 #### ⚽ NAC Breda — 2nd in the Eerste Divisie
 
 | | Team | P | GD | Pts |
 |--:|:--|--:|--:|--:|
-| 1 | Heracles Almelo[a] (X) | 19 | +42 | 48 |
-| **2** | **NAC Breda (X)** | **19** | **+14** | **37** |
+| 1 | Heracles Almelo[a] (X) | 20 | +45 | 51 |
+| **2** | **NAC Breda (X)** | **20** | **+16** | **40** |
 | 3 | Almere City | 19 | +18 | 34 |
 
 <!-- live:end -->
